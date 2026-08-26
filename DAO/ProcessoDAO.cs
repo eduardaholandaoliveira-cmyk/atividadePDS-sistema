@@ -22,7 +22,6 @@ namespace AppWebExemplo.DAO
 
                 //Buscando e abrindo a conexão com banco de dados
                 using var con = _conexao.GetConnection();
-                con.Open();
 
                 string sql = "SELECT * FROM processos";
                 using var comando = con.CreateCommand();
